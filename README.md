@@ -63,6 +63,8 @@ https://minnie.tuhs.org/cgi-bin/utree.pl
 
 https://www.spinellis.gr/pubs/jrnl/2016-EMPSE-unix-history/html/unix-history.html
 
+https://repository.cern/records/22k7n-bk780/preview/CM-P00065584.pdf#page=28
+
 [https://williambader.com/museum/dell/xenixhistory.html](https://williambader.com/museum/dell/xenixhistory.html)
 [https://levenez.com/unix/unix_letter.pdf](https://levenez.com/unix/unix_letter.pdf)
 
