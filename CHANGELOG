@@ -1,6 +1,16 @@
 Unix Timeline | CHANGELOG
 ===================================================
 
+v0.8
+- Add MNOS
+- Add DEMOS
+- Add relation between MNOS and DEMOS
+
+v0.7.1
+- Fix wrong link for System III
+- Fix wrong link for System V
+- Change connector type between OpenServer and OpenServer 10
+
 v0.7
 
 - Add Darwin
