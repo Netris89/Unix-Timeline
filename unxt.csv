@@ -38,6 +38,7 @@
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "N","System III","#298ee6","UNIX/TS","1981","1983",,"https://en.wikipedia.org/wiki/UNIX_System_III",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"N","UNIX Release 4","#298ee6","System III","1982","1983",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "# HP-UX is in fact 2 version of the same OS developped in parallel up until 7. when HP decided to converge them into one version. This is why the version seem to jump all over the place or repeat themselves",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 "N","HP-UX","#00a1dc","System V","1983","2025.12.31",,"https://en.wikipedia.org/wiki/HP-UX","2.0","1983.08",,"5.0","1985",,"1.0","1986.11.20",,"6.0","1987",,"3.0","1988",,"7.0","1990",,"8.0","1991.01",,"9.0","1992.07",,"10.0","1995",,"11.0","1997",,,,,,,,,,,,,,
