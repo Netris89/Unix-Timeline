@@ -16,7 +16,7 @@ The goal of this is to provide a visual timeline of the genealogy of Unix histor
 
 This is not intended as an up-to-date list of past and current Unix systems. As such, families of systems will be included instead of each individual case (This is mostly true for newer systems : i.e. FreeBSD will be included but not GhostBSD or NomadBSD.). I reserve the right to disobey this rule at my own discretion.
 
-As sources can often be contradictory or even difficult to find, I relied heavily on the dates provided by Wikipedia as a eciding factor since it can be fairly neutral in my opinion. Any help in compiling the data is more than welcome.
+As sources can often be contradictory or even difficult to find, I relied heavily on the dates provided by Wikipedia as a deciding factor since it can be fairly neutral in my opinion. Any help in compiling the data is more than welcome.
 
 
 ## CONTRIBUTING
