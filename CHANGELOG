@@ -1,12 +1,23 @@
 Unix Timeline | CHANGELOG
 ===================================================
 
+v0.9
+
+- Add BOS
+- Add CB-UNIX
+- Add UNIX/TS
+- Make UNIX/TS parent of System III
+- Make System III parent of System IV and rename it to UNIX Release 4
+- Make UNIX Release 4 parent of System V
+
 v0.8
+
 - Add MNOS
 - Add DEMOS
 - Add relation between MNOS and DEMOS
 
 v0.7.1
+
 - Fix wrong link for System III
 - Fix wrong link for System V
 - Change connector type between OpenServer and OpenServer 10
